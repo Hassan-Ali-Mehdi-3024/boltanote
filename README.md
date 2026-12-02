@@ -5,9 +5,9 @@
 
 **A talking banknote reader for blind people in Pakistan. Point the phone camera at a note; it says the value out loud in Urdu (or English). Runs in any phone browser, offline once loaded.**
 
-[Live demo](https://boltanote.vercel.app) · [Report (PDF)](https://boltanote.vercel.app/report.pdf) · [Slides](https://boltanote.vercel.app/slides.pdf) · [Video](https://youtu.be/P0O-qhMldGI) · [LinkedIn: not posted](#linkedin) · [Dataset (Kaggle)](https://www.kaggle.com/datasets/rafayqayyum/pakistan-image-currency-dataset) · [Model card](model_card.json)
+[Live demo](https://boltanote.vercel.app) · [Report (PDF)](https://boltanote.vercel.app/report.pdf) · [Slides](https://boltanote.vercel.app/slides.pdf) · [Video](https://youtu.be/P0O-qhMldGI) · [Dataset (Kaggle)](https://www.kaggle.com/datasets/rafayqayyum/pakistan-image-currency-dataset) · [Model card](model_card.json)
 
-Deep Learning semester project, BSCS-7A, Superior University, Lahore. Instructor: Dr. Munir Ahmad. Author: Hassan Ali Mehdi.
+Deep Learning semester project. Instructor: Dr. Munir Ahmad. Author: [Hassan Ali Mehdi](https://hassanalimehdi.com/about/).
 
 ![Augmented training photos](results/figures/augmentations.png)
 
@@ -138,10 +138,6 @@ Every part of the project is on two separate hosts, so one outage never breaks a
 | "No note" photos (Imagenette) | [github.com/fastai/imagenette](https://github.com/fastai/imagenette) | [s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz](https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz) |
 | Model card (JSON) | [boltanote.vercel.app/model_card.json](https://boltanote.vercel.app/model_card.json) | [github.com/Hassan-Ali-Mehdi-3024/boltanote/raw/main/model_card.json](https://github.com/Hassan-Ali-Mehdi-3024/boltanote/raw/main/model_card.json) |
 | Project summary (JSON) | [boltanote.vercel.app/project.json](https://boltanote.vercel.app/project.json) | [hassan-ali-mehdi-3024.github.io/boltanote/project.json](https://hassan-ali-mehdi-3024.github.io/boltanote/project.json) |
-
-### LinkedIn
-
-Due to legal commitments with the company where I work, I can't use my LinkedIn for personal use while I'm employed there.
 
 ## Limits
 
