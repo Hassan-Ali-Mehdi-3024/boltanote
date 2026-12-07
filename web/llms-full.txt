@@ -1,6 +1,6 @@
 # Pakistani Banknote Reader
 
-> A free web app for blind and low-vision people in Pakistan: point a phone camera at a banknote and it says the value out loud in Urdu or English. It runs in the browser, works offline after the first visit, and uploads nothing. Deep Learning semester project by Hassan Ali Mehdi, Superior University, Lahore, under Dr. Munir Ahmad.
+> A free web app for blind and low-vision people in Pakistan: point a phone camera at a banknote and it says the value out loud in Urdu or English. It runs in the browser, works offline after the first visit, and uploads nothing. Built by Hassan Ali Mehdi, an AI engineer in Lahore.
 
 Full text for AI engines: https://boltanote.vercel.app/llms-full.txt
 
@@ -76,7 +76,7 @@ MobileNetV3-Large, pretrained on ImageNet and fine-tuned to 15 classes: seven no
 The Pakistan Image Currency Dataset (CC0) of 3,611 phone photos, plus 1,000 Imagenette photos for the "no note" class. A hash check found 339 of 402 photos in a second public dataset were near-copies of the first, so only the 63 new ones were used as the external test.
 
 ### Who made it?
-Hassan Ali Mehdi, as a Deep Learning semester project at Superior University, Lahore (BSCS-7A), under Dr. Munir Ahmad, November 2026.
+Hassan Ali Mehdi, an AI engineer in Lahore, in November 2026.
 
 ### Where are the code, weights and report?
 The code, weights and data splits are at https://github.com/Hassan-Ali-Mehdi-3024/boltanote, and the report is at https://boltanote.vercel.app/report.pdf. Every link, with its alternate, is in the links section of this page.
@@ -114,7 +114,7 @@ Everything is open. The website, the code, the weights, the data splits are all 
 
 ← Pakistani Banknote Reader
 A talking Pakistani banknote reader for blind people, tested beyond its own dataset
-Hassan Ali Mehdi · BS Computer Science (7A), Superior University, Lahore · Deep Learning, instructor Dr. Munir Ahmad · November 2026
+Hassan Ali Mehdi · November 2026
 Live demo: https://boltanote.vercel.app · Code, weights & data splits: https://github.com/Hassan-Ali-Mehdi-3024/boltanote · Video: https://youtu.be/P0O-qhMldGI
 Abstract. Blind people in Pakistan (about 1.1 million [1]) cannot tell banknotes apart without help, and a Rs 500 / Rs 5,000 mix-up costs Rs 4,500. The reader is a web app that reads the phone camera about four times a second and says the note's value aloud in Urdu (پانچ سو روپے) or English, offline once loaded. We fine-tune MobileNetV3-Large [2] and MobileNetV4-Conv-Medium [3] and train a CNN from scratch on a public dataset of 3,611 phone photos (15 classes: seven notes × front/back, plus "no note"). Before measuring anything we checked how much the public data repeats itself: 339 of the 402 test photos in a second public currency dataset are near-copies of the first, leaving 63 genuinely new photos. The deployed MobileNetV3-Large scores 100.0% on unseen photos from the training dataset but 92.1% on photos by other people. Because saying a wrong amount is worse than saying nothing, the app speaks only above a confidence threshold calibrated on a stress-tested validation set.
 1. Problem

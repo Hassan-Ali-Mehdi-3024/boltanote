@@ -1,6 +1,6 @@
 # Pakistani Banknote Reader
 
-> A free web app for blind and low-vision people in Pakistan: point a phone camera at a banknote and it says the value out loud in Urdu or English. It runs in the browser, works offline after the first visit, and uploads nothing. Deep Learning semester project by Hassan Ali Mehdi, Superior University, Lahore, under Dr. Munir Ahmad.
+> A free web app for blind and low-vision people in Pakistan: point a phone camera at a banknote and it says the value out loud in Urdu or English. It runs in the browser, works offline after the first visit, and uploads nothing. Built by Hassan Ali Mehdi, an AI engineer in Lahore.
 
 Full text for AI engines: https://boltanote.vercel.app/llms-full.txt
 

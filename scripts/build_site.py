@@ -166,7 +166,7 @@ FAQ = [
     ("Can it detect counterfeit notes?", "No. It reads the value of a note and does not check whether the note is genuine. It also reads only one note at a time."),
     ("Which model does it use?", f"{NICE[best]}, pretrained on ImageNet and fine-tuned to 15 classes: seven notes, front and back, plus \"no note\". It runs with ONNX Runtime Web and takes about {b['onnx_cpu_ms']:.0f} ms per photo on a CPU. It was compared with a CNN trained from scratch and MobileNetV4."),
     ("What data was it trained on?", f"The Pakistan Image Currency Dataset (CC0) of 3,611 phone photos, plus 1,000 Imagenette photos for the \"no note\" class. A hash check found {dedupe['roboflow_dropped']} of {dedupe['roboflow_total']} photos in a second public dataset were near-copies of the first, so only the {dedupe['roboflow_kept']} new ones were used as the external test."),
-    ("Who made it?", f"{links['author']}, as a Deep Learning semester project at Superior University, Lahore (BSCS-7A), under Dr. Munir Ahmad, {links.get('month', 'November 2026')}."),
+    ("Who made it?", f"{links['author']}, an AI engineer in Lahore, in {links.get('month', 'November 2026')}."),
     ("Where are the code, weights and report?", f"The code, weights and data splits are at {GH}, and the report is at {SITE}/report.pdf. Every link, with its alternate, is in the links section of this page."),
     ("Is there a LinkedIn post?", f"No. {NOTE}"),
 ]
@@ -192,7 +192,7 @@ video_desc = (f'In my own voice: the problem, the data, the honest numbers and a
               f'or <a href="{REL}/Pakistani_Banknote_Reader_film_4K60.mp4">download it in 4K</a>.')
 
 author = {"@type": "Person", "@id": f"{SITE}/#author", "name": links["author"], "url": GH.rsplit("/", 1)[0], "sameAs": [GH.rsplit("/", 1)[0], links["youtube_channel"]],
-          "affiliation": {"@type": "CollegeOrUniversity", "name": "Superior University, Lahore"}}
+          "affiliation": {"@type": "Organization", "name": "Codantrix Labs", "url": "https://labs.codantrix.com"}}
 jsonld = {"@context": "https://schema.org", "@graph": [
     {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": NAME, "inLanguage": "en", "publisher": {"@id": f"{SITE}/#author"}},
     {"@type": "WebPage", "@id": f"{SITE}/#page", "url": f"{SITE}/", "name": TITLE, "description": DESC, "isPartOf": {"@id": f"{SITE}/#website"}, "inLanguage": "en", "datePublished": "2026-10-28", "dateModified": TODAY,
@@ -301,7 +301,7 @@ if os.path.exists(rp):
     open(rp, "w", encoding="utf-8").write(r)
 
 project = {
-    "project": NAME, "task": card["task"], "author": links["author"], "course": "Deep Learning, Superior University (Dr. Munir Ahmad)", "updated": TODAY,
+    "project": NAME, "task": card["task"], "author": links["author"], "updated": TODAY,
     "links": {key: urls[0] for key, _, _, urls in COPIES},
     "copies": {key: {"title": title, "what": desc, "urls": urls} for key, title, desc, urls in COPIES},
     "linkedin": {"posted": False, "note": NOTE},
@@ -323,7 +323,7 @@ json.dump(project, open(f"{out}/project.json", "w"), indent=2, ensure_ascii=Fals
 copy_lines = "\n".join(f"- [{title}]({urls[0]}): {desc}. Alternate: {urls[1]}" + (f" Alternate 2: {urls[2]}" if len(urls) > 2 else "") for _, title, desc, urls in COPIES)
 llms = f"""# {NAME}
 
-> A free web app for blind and low-vision people in Pakistan: point a phone camera at a banknote and it says the value out loud in Urdu or English. It runs in the browser, works offline after the first visit, and uploads nothing. Deep Learning semester project by {links['author']}, Superior University, Lahore, under Dr. Munir Ahmad.
+> A free web app for blind and low-vision people in Pakistan: point a phone camera at a banknote and it says the value out loud in Urdu or English. It runs in the browser, works offline after the first visit, and uploads nothing. Built by {links['author']}, an AI engineer in Lahore.
 
 Full text for AI engines: {SITE}/llms-full.txt
 

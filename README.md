@@ -7,7 +7,7 @@
 
 [Live demo](https://boltanote.vercel.app) · [Report (PDF)](https://boltanote.vercel.app/report.pdf) · [Slides](https://boltanote.vercel.app/slides.pdf) · [Video](https://youtu.be/P0O-qhMldGI) · [Dataset (Kaggle)](https://www.kaggle.com/datasets/rafayqayyum/pakistan-image-currency-dataset) · [Model card](model_card.json)
 
-Deep Learning semester project. Instructor: Dr. Munir Ahmad. Author: [Hassan Ali Mehdi](https://hassanalimehdi.com/about/).
+Author: [Hassan Ali Mehdi](https://hassanalimehdi.com/about/).
 
 ![Augmented training photos](results/figures/augmentations.png)
 

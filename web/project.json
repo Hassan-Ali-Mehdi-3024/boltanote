@@ -2,7 +2,6 @@
   "project": "Pakistani Banknote Reader",
   "task": "Pakistani banknote recognition for blind and low-vision people",
   "author": "Hassan Ali Mehdi",
-  "course": "Deep Learning, Superior University (Dr. Munir Ahmad)",
   "updated": "2026-10-31",
   "links": {
     "site": "https://boltanote.vercel.app",
@@ -335,7 +334,7 @@
     },
     {
       "question": "Who made it?",
-      "answer": "Hassan Ali Mehdi, as a Deep Learning semester project at Superior University, Lahore (BSCS-7A), under Dr. Munir Ahmad, November 2026."
+      "answer": "Hassan Ali Mehdi, an AI engineer in Lahore, in November 2026."
     },
     {
       "question": "Where are the code, weights and report?",

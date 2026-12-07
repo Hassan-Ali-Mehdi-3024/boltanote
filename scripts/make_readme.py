@@ -49,7 +49,7 @@ md = f"""# Pakistani Banknote Reader
 
 {L('site', 'Live demo')} · {L('report', 'Report (PDF)')} · {L('slides', 'Slides')} · {L('youtube', 'Video')} · [LinkedIn: not posted](#linkedin) · [Dataset (Kaggle)]({links['dataset']}) · [Model card](model_card.json)
 
-Deep Learning semester project, BSCS-7A, Superior University, Lahore. Instructor: Dr. Munir Ahmad. Author: {links['author']}.
+Author: {links['author']}.
 
 ![Augmented training photos](results/figures/augmentations.png)
 
