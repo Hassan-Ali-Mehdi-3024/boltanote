@@ -166,7 +166,7 @@ FAQ = [
     ("Can it detect counterfeit notes?", "No. It reads the value of a note and does not check whether the note is genuine. It also reads only one note at a time."),
     ("Which model does it use?", f"{NICE[best]}, pretrained on ImageNet and fine-tuned to 15 classes: seven notes, front and back, plus \"no note\". It runs with ONNX Runtime Web and takes about {b['onnx_cpu_ms']:.0f} ms per photo on a CPU. It was compared with a CNN trained from scratch and MobileNetV4."),
     ("What data was it trained on?", f"The Pakistan Image Currency Dataset (CC0) of 3,611 phone photos, plus 1,000 Imagenette photos for the \"no note\" class. A hash check found {dedupe['roboflow_dropped']} of {dedupe['roboflow_total']} photos in a second public dataset were near-copies of the first, so only the {dedupe['roboflow_kept']} new ones were used as the external test."),
-    ("Who made it?", f"{links['author']}, an AI engineer in Lahore, in {links.get('month', 'November 2026')}."),
+    ("Who made it?", f"{links['author']}, an AI engineer in Lahore."),
     ("Where are the code, weights and report?", f"The code, weights and data splits are at {GH}, and the report is at {SITE}/report.pdf. Every link, with its alternate, is in the links section of this page."),
     ("Is there a LinkedIn post?", f"No. {NOTE}"),
 ]

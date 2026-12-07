@@ -76,7 +76,7 @@ MobileNetV3-Large, pretrained on ImageNet and fine-tuned to 15 classes: seven no
 The Pakistan Image Currency Dataset (CC0) of 3,611 phone photos, plus 1,000 Imagenette photos for the "no note" class. A hash check found 339 of 402 photos in a second public dataset were near-copies of the first, so only the 63 new ones were used as the external test.
 
 ### Who made it?
-Hassan Ali Mehdi, an AI engineer in Lahore, in November 2026.
+Hassan Ali Mehdi, an AI engineer in Lahore.
 
 ### Where are the code, weights and report?
 The code, weights and data splits are at https://github.com/Hassan-Ali-Mehdi-3024/boltanote, and the report is at https://boltanote.vercel.app/report.pdf. Every link, with its alternate, is in the links section of this page.
